@@ -4,8 +4,7 @@
 An interactive Tableau dashboard analyzing how flight ticket prices vary by airline, class, route, duration and days left before departure.
 
 ## 📷 Preview
-![Dashboard](dashboard.png)
-
+![Dashboard](Flight%20dashboard.png)
 ## ✨ Features
 - KPIs: average, maximum and minimum price, total flights and average duration
 - Filters for airline, source city and destination city
