@@ -19,5 +19,8 @@ An interactive Tableau dashboard analyzing how flight ticket prices vary by airl
 - Vistara (30,397) and Air India (23,507) have the highest average prices.
 - Chennai → Bangalore is the most expensive route on average (25,082).
 
+## 🔗 Live Dashboard
+[View on Tableau Public](PASTE_YOUR_LINK_HERE)
+
 ## 🛠️ Tools Used
 - Tableau
